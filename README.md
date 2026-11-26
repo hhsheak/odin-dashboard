@@ -3,6 +3,7 @@
 Project done as part of the Odin Project Intermediate HTML and CSS course to practice using CSS grid.
 
 Photo credits:
+
 Red panda: Xiangkun ZHU (https://unsplash.com/photos/a-red-panda-on-a-tree-branch-HKyOAZkFzRM)
 
 Elephant: Geranimo (https://unsplash.com/photos/african-elephant-in-dense-green-forest-f0oe9P9Yixs)
